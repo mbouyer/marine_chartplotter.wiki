@@ -25,3 +25,22 @@ though a LDO regulator.
 The PIC18F25K22 monitors the power button, and also drives its red/green led.
 It controls two buck converted: one which provides +5V to the LIME2 board,
 and one which provides +3.6V to other parts of the board (GPS and interfaces).
+
+## audio
+The A20 has a stereo headphone output. Here the two output are mixed, and
+input to a mono amplifier which can drive a small speacker. This is mainly
+for alarms, so it doesn't need HIFI quality.
+
+## NMEA0183
+This part connects with the GPS module (3.3V TTL serial), the DSC/AIS VHS
+(RS422) and the A20 serial ports (3.3V TTL serial).
+The GPS will take input from the A20. The AIS output will go to the A20.
+The VHS's GPS input can be directly from the GPS module, or from the A20.
+This is controlled by the RS422_CPU_TXRQ signal, from a GPIO of the A20.
+The intent is that the GPS module will always be powered, so that the VHF
+can get and display position informations even if the A20 is off.
+We need buffers so that no voltage is applied to the A20 inputs when it's off.
+
+## CAN
+The A20 has a CAN module, here we add a CAN transiever. This will be used
+to connect to a CAN bus eventually.
