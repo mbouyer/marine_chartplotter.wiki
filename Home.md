@@ -35,3 +35,29 @@ sleep.
 From my experiments, the LCD backlight will need at most 5W, and the LIME2
 also at most 5W with LCD on and both cores busy. With LCD off the power
 requirements is between 1W and 2W, depending on what OpenCPN is doing.
+
+There are 4 custom boards in the project. The most important one is
+"marine_gps" which provides 5V to the LIME2, and offers interfaces with
+a GPS module and outside equipements. See the page "marine_gps board"
+for details.
+
+There is also a small board (connect_board) with connectors, connected to the
+marine_gps board with HE10 connectors. The point is to be able to easily
+disconnect and remove the chartplotter (e.g. to do software developement at
+home).  It also allows to feed the DSC VHF from another GPS with just
+2 jumpers move.
+
+The third board (gps_module) is where the GPS module is plugged into.
+It's connected to the marine_gps board using a flat cable and HE10
+connectors. It will be installed at the top of the enclosure, but it
+could also be moved outside the enclosure if needed.
+I choose a module based on the MTK3339 chipset, for its low power requirements
+and good sensivity. The integrated log could also be usefull in the future.
+This board is for the Microstack GPS module from element14. A local 3.3V
+LDO regulator will provide the module with a stable power supply.
+The Adafruit ultimate GPS module could also be used but it's more
+expensive.
+
+The last board holds 5G MEC switches. One of them (with a red/green LED)
+will be for power control, the others provide inputs to the A20 via the
+LRADC0 interface with appropriate resistors.
