@@ -38,7 +38,7 @@ requirements is between 1W and 2W, depending on what OpenCPN is doing.
 
 There are 4 custom boards in the project. The most important one is
 "marine_gps" which provides 5V to the LIME2, and offers interfaces with
-a GPS module and outside equipements. See the page "marine_gps board"
+a GPS module and outside equipements. See the page "[marine_gps board](https://github.com/mbouyer/marine_chartplotter/wiki/Main-(%22marine_gps%22)-board)"
 for details.
 
 There is also a small board (connect_board) with connectors, connected to the
