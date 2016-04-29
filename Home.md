@@ -17,6 +17,7 @@ My conclusions was
   screen may be difficult to use in harsh conditions. On the other hand
   OpenCPN can be driven from keyboard quite easily.
 * The beaglebone black lacks CPU power for the task.
+
 I then tested with an A20-based Cubieboard and a HDMI display, and found
 that this was good enough. So I need a A20-based computer, and a display.
 
