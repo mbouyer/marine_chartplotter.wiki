@@ -47,6 +47,8 @@ marine_gps board with HE10 connectors. The point is to be able to easily
 disconnect and remove the chartplotter (e.g. to do software developement at
 home).  It also allows to feed the DSC VHF from another GPS with just
 2 jumpers move.
+[[https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/connect_front.jpg|alt=connect front]]
+[[https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/connect_back.jpg|alt=connect back]]
 
 The third board (gps_module) is where the GPS module is plugged into.
 It's connected to the marine_gps board using a flat cable and HE10
@@ -58,7 +60,12 @@ This board is for the Microstack GPS module from element14. A local 3.3V
 LDO regulator will provide the module with a stable power supply.
 The Adafruit ultimate GPS module could also be used but it's more
 expensive.
+[[https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/gps_front.jpg|alt=GPS front]]
+[[https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/gps_back.jpg|alt=GPS back]]
+[[https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/gps_with_module.jpg|alt=with GPS module]]
 
 The last board holds 5G MEC switches. One of them (with a red/green LED)
 will be for power control, the others provide inputs to the A20 via the
 LRADC0 interface with appropriate resistors.
+[[https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/buttons_front.jpg|alt=buttons front]]
+[[https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/buttons_back.jpg|alt=buttons back]]
