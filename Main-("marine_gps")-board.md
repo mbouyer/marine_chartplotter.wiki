@@ -1,6 +1,10 @@
 This board will interfaces to the Lime2 board through two 40pin 1.27mm
 connectors. Not all signals are used, unused one are routed to pin headers
 for future use. The different blocks are described below.
+
+[[https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/main_front.jpg|alt=main front|500px|link=https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/main_front.jpg]]
+[[https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/main_back.jpg|alt=main back|500px|link=https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/main_back.jpg]]
+
 ## power
 This will be connected to the +12V battery and provide different voltages
 to various parts. There is actually two 12V inputs: one from the main boat
