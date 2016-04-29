@@ -22,7 +22,7 @@ I then tested with an A20-based Cubieboard and a HDMI display, and found
 that this was good enough. So I need a A20-based computer, and a display.
 
 I found that Olimex (olimex.com) has a 15" full-HD display and a few A20 board,
-and everithing is open-source hardware designs. So I selected this display,
+and everything is open-source hardware designs. So I selected this display,
 and the A20-OLinuXIno-LIME2 board. The LCD-OLinuXino-15.6FHD backlight
 requires 5V power supply, but looking at the schematic you see that
 this 5V input goes to a boost converter to provide the LCD with 10V.
