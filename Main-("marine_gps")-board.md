@@ -47,5 +47,5 @@ The A20 has a CAN module, here we add a CAN transiever. This will be used
 to connect to a CAN bus eventually.
 
 Here are images of the manufactured PCB:
-[[https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/main_front.jpg|alt=main front|500px|link=https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/main_front.jpg]]
-[[https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/main_back.jpg|alt=main back|500px|link=https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/main_back.jpg]]
+[[https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/main_front.jpg|alt=main front]]
+[[https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/main_back.jpg|alt=main back]]
