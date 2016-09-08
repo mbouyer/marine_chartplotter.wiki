@@ -1,5 +1,7 @@
 # An open-source marine chart plotter
 
+[[https://github.com/mbouyer/marine_chartplotter/blob/master/hardware/images/chartplotter.jpg|alt=chartplotter]]
+
 The goal is to build a low-power hardware which can run OpenCPN
 (http://opencpn.org/). The main display will be indoor, but the unit
 will later be expanded to provide usefull informations to outdoor displays.
